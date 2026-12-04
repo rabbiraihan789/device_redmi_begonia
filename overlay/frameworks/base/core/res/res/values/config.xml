@@ -306,8 +306,8 @@
         <item>/system/bin/surfaceflinger</item>
     </string-array>
 
-    <!-- Enable Zram writeback feature to allow unused pages in zram be written to flash. -->
-    <bool name="config_zramWriteback">true</bool>
+    <!-- Zram is not used on this kernel; swap is backed by zswap/vbswap. -->
+    <bool name="config_zramWriteback">false</bool>
 
     <!-- List of files pinned by the Pinner Service with the apex boot image b/119800099 -->
     <string-array translatable="false" name="config_apexBootImagePinnerServiceFiles">
