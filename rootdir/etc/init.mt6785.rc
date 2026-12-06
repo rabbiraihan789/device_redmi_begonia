@@ -890,6 +890,8 @@ on property:sys.boot_completed=1
     write /dev/stune/top-app/schedtune.prefer_idle 0
     write /dev/stune/rt/schedtune.prefer_idle 0
     write /dev/stune/top-app/schedtune.boost 0
+    write /sys/devices/system/cpu/cpufreq/schedutil/up_rate_limit_us 2000
+    write /sys/devices/system/cpu/cpufreq/schedutil/down_rate_limit_us 15000
     write /proc/sys/kernel/sched_migration_cost_ns 200000
 
     # restore perf. parameters
